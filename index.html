@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Emin Nur</title>
+</head>
+<body>
+<nav class="navbar">
+  <div class="logo"><h1>Emin</h1></div>
+
+  <div class="hamburger" id="hamburger">
+    &#9776;
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+   
+  </nav>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="img">
+              <img src="assets/be66ec4c-d73a-40e5-adda-3632bd89908e.jpeg" alt="emin's avatar">
+        </div>
+          <div class="hero-text">
+             <h1 class="hero-introduction">Hi, I'm <span>Emin</span> and I'm a Software Developer</h1>  
+      <p class="hero-p">As you can see this is my personal website, which is I made in 5sec. I'm Just kidding. Anyway Let's explore this ugly-ass website!</p>
+      <a href="#">Hell yeah</a>
+          </div>
+      </div>
+   
+    </section>
+
+     <section id="about" class="about">
+      <h2 class="about-title">About Me</h2>
+        <div class="about-grid">
+        <div class="card">
+        <h2>Who's Emin</h2>
+        <p>Emin is a first year college student who's trying to be full stack developer. He's from somalia. Also he can speaks c1 Turkish, b1-b2 English, and b1 Somalian.</p>
+        </div>
+        <div class="card">
+        <h2>What Emin does?</h2>
+        <p>Curently, Emin is working on some projects, studying and trying to be his best day by day.</p>
+        </div>
+        <div class="card">
+        <h2>What Emin's hobbis?</h2>
+        <p>Since his childhood Emin loves to do everything. Like everything, he plays basketball, soccer, volleyball, chess, video games ,and tennis. He also likes to watch every sport he can. </p>
+        </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="contact">
+      <div class="contact-container">
+      <h2>Contact</h2>
+      <p>I'm not a famous person or anything, but if you'd like to check out my Spotify or Instagram, feel free to tap the icons below. And if you'd like to be friends, you can also text me on Discord.
+
+      </p>
+      <div class="social-icons">
+      <a href="https://open.spotify.com/user/zqoay38903v9iq5bo8xyaftw9?si=0e8ff28b43ff4145" target="_blank"><i class="fab fa-spotify"></i></a>
+      <a href="https://www.instagram.com/realeminhere" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://discordapp.com/users/225." target="_blank"><i class="fab fa-discord"></i></a>
+      </div>
+      </div>
+    </section>
+   <script>
+  const hamburger = document.getElementById("hamburger");
+  const navLinks = document.getElementById("nav-links");
+
+  hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
+</script>
+
+</body>
+</html>
